@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: fontone;
+  src: url(/fonts/Lausanne-300.woff2);
+}
+@font-face {
+  font-family: fonttwo;
+  src: url(/fonts/Lausanne-500.woff2);
+}
+
+#menu #menuChild {
+  opacity: 0;
+  transition: all ease 0.3s;
+}
+
+#menu:hover #menuChild {
+  opacity: 1;
+}
+
+.moveX {
+  animation-name: textMoveAnimation;
+  animation-timing-function: linear;
+  animation-duration: 6s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes textMoveAnimation {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
